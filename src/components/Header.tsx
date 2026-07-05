@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight, Code2 } from 'lucide-react';
+import { Menu, X, ArrowUpRight, Code2, Github, Linkedin, FileText } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 export default function Header() {
@@ -35,7 +35,7 @@ export default function Header() {
       id="main-header"
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#05050a]/80 backdrop-blur-md border-b border-[#00f0ff]/10 py-4 shadow-lg'
+          ? 'bg-[#05050a]/90 backdrop-blur-md border-b border-[#00f0ff]/10 py-4 shadow-lg'
           : 'bg-transparent py-6'
       }`}
     >
@@ -65,15 +65,43 @@ export default function Header() {
           ))}
         </nav>
 
-        {/* CTA Button */}
+        {/* CTA & Socials */}
         <div className="hidden md:flex items-center gap-4">
+          <a
+            href="https://github.com/AdityaRaj6753"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-2 rounded-xl bg-[#0c0d22] border border-gray-800 text-gray-400 hover:text-[#00f0ff] hover:border-[#00f0ff]/40 transition-all shadow-md"
+            title="GitHub Profile"
+          >
+            <Github className="w-4 h-4" />
+          </a>
+          <a
+            href="https://www.linkedin.com/in/aditya-raj-bb2030290"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="p-2 rounded-xl bg-[#0c0d22] border border-gray-800 text-gray-400 hover:text-[#ff007f] hover:border-[#ff007f]/40 transition-all shadow-md"
+            title="LinkedIn Profile"
+          >
+            <Linkedin className="w-4 h-4" />
+          </a>
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-4 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-[#00f0ff] border border-[#00f0ff]/30 hover:border-[#00f0ff] bg-[#00f0ff]/5 hover:bg-[#00f0ff]/10 transition-all duration-300 flex items-center gap-1.5"
+            title="View Resume PDF"
+          >
+            <FileText className="w-3.5 h-3.5" />
+            Resume
+          </a>
           <a
             href="#contact"
             onClick={(e) => handleSmoothScroll(e, 'contact')}
-            className="relative px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#00f0ff]/40 bg-gradient-to-r from-[#00f0ff]/10 to-transparent hover:from-[#00f0ff]/20 hover:to-[#ff007f]/20 hover:border-[#ff007f]/60 transition-all duration-300 flex items-center gap-1.5 group"
+            className="relative px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#ff007f]/40 bg-gradient-to-r from-[#ff007f]/10 to-transparent hover:from-[#ff007f]/20 hover:to-[#00f0ff]/20 hover:border-[#00f0ff]/60 transition-all duration-300 flex items-center gap-1.5 group"
           >
             Hire Me
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#00f0ff] group-hover:text-[#ff007f] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+            <ArrowUpRight className="w-3.5 h-3.5 text-[#ff007f] group-hover:text-[#00f0ff] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
           </a>
         </div>
 
@@ -111,6 +139,36 @@ export default function Header() {
                   {link.name}
                 </a>
               ))}
+              
+              {/* Mobile Socials & Actions Row */}
+              <div className="flex gap-3 pt-2">
+                <a
+                  href="https://github.com/AdityaRaj6753"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3 rounded-xl bg-[#0c0d22] border border-gray-800 text-gray-400 hover:text-[#00f0ff] flex-1 flex justify-center transition-all"
+                >
+                  <Github className="w-5 h-5" />
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/aditya-raj-bb2030290"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3 rounded-xl bg-[#0c0d22] border border-gray-800 text-gray-400 hover:text-[#ff007f] flex-1 flex justify-center transition-all"
+                >
+                  <Linkedin className="w-5 h-5" />
+                </a>
+                <a
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3 rounded-xl bg-[#00f0ff]/5 border border-[#00f0ff]/20 text-[#00f0ff] flex-1 flex justify-center items-center gap-1.5 transition-all text-xs font-semibold"
+                >
+                  <FileText className="w-4 h-4" />
+                  Resume
+                </a>
+              </div>
+
               <a
                 href="#contact"
                 onClick={(e) => {

@@ -75,7 +75,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative py-24 bg-[#070814] overflow-hidden">
+    <section id="contact" className="relative py-24 bg-[#05050a]/40 backdrop-blur-md border-b border-[#00f0ff]/5 overflow-hidden">
       {/* Glow Effects */}
       <div className="absolute top-1/4 right-0 w-[400px] h-[400px] bg-[#00f0ff]/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-[#ff007f]/5 rounded-full blur-[120px] pointer-events-none" />
@@ -102,7 +102,7 @@ export default function Contact() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
           
           {/* Left Column: Get in touch (5 cols) */}
-          <div className="lg:col-span-5 flex flex-col justify-between space-y-8 bg-[#090a18]/60 border border-gray-800 rounded-3xl p-8 sm:p-10">
+          <div className="lg:col-span-5 flex flex-col justify-between space-y-8 bg-[#090a18]/45 backdrop-blur-md border border-gray-800/80 rounded-3xl p-8 sm:p-10">
             <div className="space-y-6">
               <h3 className="text-2xl font-display font-extrabold text-white tracking-tight">
                 Get in touch today
@@ -166,7 +166,7 @@ export default function Contact() {
           </div>
 
           {/* Right Column: Contact Form (7 cols) */}
-          <div className="lg:col-span-7 bg-[#090a18]/40 border border-gray-800 rounded-3xl p-8 sm:p-10 relative">
+          <div className="lg:col-span-7 bg-[#090a18]/30 backdrop-blur-md border border-gray-800/85 rounded-3xl p-8 sm:p-10 relative">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 {/* Name */}

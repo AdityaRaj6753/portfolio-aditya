@@ -42,7 +42,7 @@ export default function Footer() {
         {/* Social Badges */}
         <div className="flex items-center gap-4">
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/aditya-raj-bb2030290"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-500 hover:text-[#00f0ff] transition-all transform hover:scale-105"
@@ -51,7 +51,7 @@ export default function Footer() {
             <Linkedin className="w-4 h-4" />
           </a>
           <a
-            href="https://github.com"
+            href="https://github.com/AdityaRaj6753"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-500 hover:text-[#ff007f] transition-all transform hover:scale-105"

@@ -7,29 +7,47 @@ import Projects from './components/Projects';
 import Testimonials from './components/Testimonials';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import ThreeDBackground from './components/ThreeDBackground';
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-[#05050a] text-gray-200 antialiased selection:bg-[#00f0ff]/30 selection:text-white">
-      {/* Dynamic Grid Background Overlay */}
-      <div className="fixed inset-0 bg-[linear-gradient(rgba(18,16,16,0)_1px,#05050a_1px),linear-gradient(90deg,rgba(18,16,16,0)_1px,#05050a_1px)] bg-[size:45px_45px] opacity-10 pointer-events-none z-0" />
+    <div className="relative min-h-screen bg-transparent text-gray-200 antialiased selection:bg-[#00f0ff]/30 selection:text-white">
+      {/* Interactive 3D Canvas Background */}
+      <ThreeDBackground />
       
       {/* Sticky Top Header */}
       <Header />
       
-      {/* Main Content Sections */}
-      <main className="relative z-10">
-        <Hero />
-        <About />
-        <Skills />
-        <Services />
-        <Projects />
-        <Testimonials />
-        <Contact />
+      {/* Main Content Sections (with transparent glassmorphic backgrounds to reveal the 3D scene) */}
+      <main className="relative z-10 pointer-events-none">
+        {/* React container elements must restore pointer-events so clicks work */}
+        <div className="pointer-events-auto">
+          <Hero />
+        </div>
+        <div className="pointer-events-auto">
+          <About />
+        </div>
+        <div className="pointer-events-auto">
+          <Skills />
+        </div>
+        <div className="pointer-events-auto">
+          <Services />
+        </div>
+        <div className="pointer-events-auto">
+          <Projects />
+        </div>
+        <div className="pointer-events-auto">
+          <Testimonials />
+        </div>
+        <div className="pointer-events-auto">
+          <Contact />
+        </div>
       </main>
 
       {/* Footer Branding & Social Links */}
-      <Footer />
+      <div className="pointer-events-auto">
+        <Footer />
+      </div>
     </div>
   );
 }

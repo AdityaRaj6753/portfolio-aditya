@@ -14,6 +14,8 @@ import {
   ChevronRight,
   Sparkles,
   Info,
+  Award,
+  CloudSun,
 } from 'lucide-react';
 import { portfolioData } from '../data';
 import { Project } from '../types';
@@ -24,13 +26,15 @@ export default function Projects() {
 
   const getProjectIcon = (id: string) => {
     switch (id) {
-      case 'text-to-3d':
-        return <Brain className="w-6 h-6 text-[#00f0ff]" />;
       case 'smart-canteen':
         return <QrCode className="w-6 h-6 text-[#ff007f]" />;
       case 'college-bookstore':
         return <BookOpen className="w-6 h-6 text-[#00f0ff]" />;
-      case 'collaborative-ecosystem':
+      case 'real-time-weather':
+        return <CloudSun className="w-6 h-6 text-[#ff007f]" />;
+      case 'campus-to-career':
+        return <Award className="w-6 h-6 text-[#00f0ff]" />;
+      case 'event-management':
         return <Calendar className="w-6 h-6 text-[#ff007f]" />;
       default:
         return <Code2 className="w-6 h-6 text-[#00f0ff]" />;
@@ -40,32 +44,11 @@ export default function Projects() {
   // Custom visual components for each project card to simulate a premium live screenshot/mockup
   const renderProjectMockup = (id: string) => {
     switch (id) {
-      case 'text-to-3d':
-        return (
-          <div className="relative w-full h-48 bg-radial from-[#0d102e] to-[#04050d] rounded-t-2xl border-b border-gray-800 flex items-center justify-center overflow-hidden">
-            {/* Mesh Background Grid */}
-            <div className="absolute inset-0 bg-[linear-gradient(rgba(0,240,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(0,240,255,0.05)_1px,transparent_1px)] bg-[size:16px_16px]" />
-            
-            {/* Concentric rotating circles simulating 3D wireframes */}
-            <div className="w-24 h-24 rounded-full border border-dashed border-[#00f0ff]/30 animate-spin flex items-center justify-center" style={{ animationDuration: '10s' }}>
-              <div className="w-16 h-16 rounded-full border border-dotted border-[#ff007f]/40 animate-spin" style={{ animationDuration: '6s', animationDirection: 'reverse' }} />
-            </div>
-
-            {/* Glowing 3D shape projection */}
-            <div className="absolute w-12 h-12 bg-gradient-to-tr from-[#00f0ff] to-[#ff007f] rounded-lg rotate-45 opacity-60 blur-[3px] animate-pulse" />
-            <div className="absolute top-4 left-4 font-mono text-[9px] text-[#00f0ff] bg-black/40 px-2 py-0.5 rounded-md">
-              GPU-Load: 4-Layer-Balance
-            </div>
-            <div className="absolute bottom-4 right-4 font-mono text-[9px] text-gray-500">
-              PyTorch / Diffusers V2
-            </div>
-          </div>
-        );
       case 'smart-canteen':
         return (
-          <div className="relative w-full h-48 bg-gradient-to-b from-[#0e0a1b] to-[#04050d] rounded-t-2xl border-b border-gray-800 flex items-center justify-center overflow-hidden">
+          <div className="relative w-full h-48 bg-gradient-to-b from-[#0e0a1b] to-[#04050d] rounded-t-2xl border-b border-gray-800/80 flex items-center justify-center overflow-hidden">
             <div className="absolute inset-0 bg-[radial-gradient(#ff007f15_1px,transparent_1px)] bg-[size:10px_10px]" />
-            <div className="flex flex-col items-center gap-2 p-4 bg-black/50 border border-gray-800 rounded-xl z-10 neon-glow-pink">
+            <div className="flex flex-col items-center gap-2 p-4 bg-black/60 border border-gray-800/80 rounded-xl z-10 neon-glow-pink">
               <QrCode className="w-14 h-14 text-[#ff007f] animate-pulse" />
               <span className="font-mono text-[8px] text-[#ff007f] tracking-widest">ORDER TOKEN #8904</span>
             </div>
@@ -79,39 +62,67 @@ export default function Projects() {
         );
       case 'college-bookstore':
         return (
-          <div className="relative w-full h-48 bg-gradient-to-b from-[#080c16] to-[#04050d] rounded-t-2xl border-b border-gray-800 flex items-center justify-center overflow-hidden">
+          <div className="relative w-full h-48 bg-gradient-to-b from-[#080c16] to-[#04050d] rounded-t-2xl border-b border-gray-800/80 flex items-center justify-center overflow-hidden">
             <div className="absolute inset-0 bg-[linear-gradient(rgba(0,240,255,0.03)_1px,transparent_1px)] bg-[size:12px_12px]" />
-            <div className="flex items-center gap-3 bg-[#0d0f22] p-4 border border-gray-800 rounded-xl w-3/4 shadow-lg">
+            <div className="flex items-center gap-3 bg-[#0d0f22]/90 p-4 border border-gray-800/80 rounded-xl w-3/4 shadow-lg">
               <BookOpen className="w-8 h-8 text-[#00f0ff]" />
               <div className="flex-1 space-y-1">
-                <div className="h-2 w-20 bg-gray-700 rounded" />
+                <div className="h-2 w-20 bg-gray-700 rounded animate-pulse" />
                 <div className="h-1.5 w-24 bg-gray-800 rounded" />
                 <div className="h-2 w-12 bg-[#00f0ff]/20 rounded mt-1" />
               </div>
             </div>
             <div className="absolute bottom-4 right-4 font-mono text-[9px] text-[#00f0ff] bg-black/40 px-2 py-0.5 rounded-md">
-              Circular Campus Economy
+              P2P Textbook Circular Economy
             </div>
           </div>
         );
-      case 'collaborative-ecosystem':
+      case 'real-time-weather':
         return (
-          <div className="relative w-full h-48 bg-radial from-[#120a1b] via-[#05050c] to-[#04050d] rounded-t-2xl border-b border-gray-800 flex items-center justify-center overflow-hidden">
+          <div className="relative w-full h-48 bg-gradient-to-b from-[#1b1025] to-[#04050d] rounded-t-2xl border-b border-gray-800/80 flex items-center justify-center overflow-hidden">
+            <div className="absolute inset-0 bg-[radial-gradient(#ff007f10_1px,transparent_1px)] bg-[size:14px_14px]" />
+            <div className="flex flex-col items-center gap-1.5 bg-[#160e22]/90 border border-gray-800/80 p-4 rounded-xl z-10 w-2/3 shadow-xl">
+              <CloudSun className="w-10 h-10 text-[#ff007f] animate-bounce" />
+              <div className="text-xl font-display font-bold text-white">28°C</div>
+              <div className="font-mono text-[8.5px] text-[#00f0ff] tracking-widest uppercase">Humidity: 64% | Scattered Clouds</div>
+            </div>
+            <div className="absolute top-4 right-4 font-mono text-[9px] text-[#00f0ff] bg-black/40 px-2 py-0.5 rounded-md">
+              OpenWeather API Live
+            </div>
+          </div>
+        );
+      case 'campus-to-career':
+        return (
+          <div className="relative w-full h-48 bg-radial from-[#0d102e] to-[#04050d] rounded-t-2xl border-b border-gray-800/80 flex items-center justify-center overflow-hidden">
+            <div className="absolute inset-0 bg-[linear-gradient(rgba(0,240,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(0,240,255,0.04)_1px,transparent_1px)] bg-[size:16px_16px]" />
+            <div className="flex flex-col items-center gap-2 bg-[#08091a]/95 border border-[#00f0ff]/30 p-4 rounded-xl z-10 w-4/5 text-center shadow-2xl">
+              <Award className="w-8 h-8 text-[#00f0ff] animate-pulse" />
+              <div className="font-display font-bold text-white text-xs">Yi-Hackathon 1st Rank Winner</div>
+              <div className="font-mono text-[8px] text-gray-500">Jamshedpur IDS Showcase 2026</div>
+            </div>
+            <div className="absolute top-4 left-4 font-mono text-[9px] text-[#00f0ff] bg-black/40 px-2 py-0.5 rounded-md">
+              Placement Automator
+            </div>
+          </div>
+        );
+      case 'event-management':
+        return (
+          <div className="relative w-full h-48 bg-radial from-[#120a1b] via-[#05050c] to-[#04050d] rounded-t-2xl border-b border-gray-800/80 flex items-center justify-center overflow-hidden">
             <div className="absolute top-4 left-4 font-mono text-[9px] text-[#ff007f] bg-black/40 px-2 py-0.5 rounded-md">
-              Event Manager Active
+              Hack Horizon 2.0 Hackathon
             </div>
             <div className="flex gap-2 w-4/5">
-              <div className="flex-1 bg-[#0b0c16] border border-[#ff007f]/20 p-3 rounded-lg flex flex-col justify-between h-24">
-                <span className="font-mono text-[9px] text-gray-500">RECRUITER PORTAL</span>
-                <span className="font-display font-semibold text-white text-xs">P2P Matching</span>
-                <div className="w-full h-1.5 bg-gray-800 rounded overflow-hidden">
+              <div className="flex-1 bg-[#0b0c16]/90 border border-[#ff007f]/20 p-3 rounded-lg flex flex-col justify-between h-24 shadow-md">
+                <span className="font-mono text-[8px] text-gray-500">REPORTS</span>
+                <span className="font-display font-semibold text-white text-[11px]">Paperless Logs</span>
+                <div className="w-full h-1 bg-gray-800 rounded overflow-hidden">
                   <div className="w-2/3 h-full bg-gradient-to-r from-[#ff007f] to-[#00f0ff]" />
                 </div>
               </div>
-              <div className="flex-1 bg-[#0b0c16] border border-[#00f0ff]/20 p-3 rounded-lg flex flex-col justify-between h-24">
-                <span className="font-mono text-[9px] text-gray-500">ATTENDEES</span>
-                <span className="font-display font-semibold text-white text-xs">Calendar Feed</span>
-                <span className="font-mono text-[10px] text-green-400">92+ RSVPs</span>
+              <div className="flex-1 bg-[#0b0c16]/90 border border-[#00f0ff]/20 p-3 rounded-lg flex flex-col justify-between h-24 shadow-md">
+                <span className="font-mono text-[8px] text-gray-500">RSVP FEED</span>
+                <span className="font-display font-semibold text-white text-[11px]">Campus Drives</span>
+                <span className="font-mono text-[9px] text-green-400">92+ Registered</span>
               </div>
             </div>
           </div>
@@ -122,7 +133,7 @@ export default function Projects() {
   };
 
   return (
-    <section id="projects" className="relative py-24 bg-[#070814] overflow-hidden">
+    <section id="projects" className="relative py-24 bg-[#05050a]/40 backdrop-blur-md border-b border-[#00f0ff]/5 overflow-hidden">
       {/* Accent lighting glows */}
       <div className="absolute top-1/2 left-0 w-[400px] h-[400px] rounded-full bg-[#00f0ff]/5 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full bg-[#ff007f]/5 blur-[120px] pointer-events-none" />
@@ -141,7 +152,7 @@ export default function Projects() {
             Recent <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00f0ff] to-[#ff007f]">Projects</span>
           </h2>
           <p className="text-gray-400 text-sm leading-relaxed">
-            Here are some of the real-world utility systems, data dashboards, and AI research generators I have built recently.
+            Here are some of the secure canteen ordering, book trading, live weather API, and prize-winning hackathon automation systems I have built.
           </p>
         </div>
 
@@ -151,7 +162,7 @@ export default function Projects() {
             <motion.div
               key={project.id}
               whileHover={{ y: -6 }}
-              className="group bg-[#090a18]/60 border border-gray-800 hover:border-gray-700 rounded-2xl flex flex-col justify-between shadow-xl overflow-hidden transition-all duration-300"
+              className="group bg-[#090a18]/45 backdrop-blur-md border border-gray-800/80 hover:border-gray-700 rounded-2xl flex flex-col justify-between shadow-xl overflow-hidden transition-all duration-300"
             >
               <div>
                 {/* Simulated Custom UI Screenshot Mockup */}

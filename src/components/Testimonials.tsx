@@ -16,7 +16,7 @@ export default function Testimonials() {
   };
 
   return (
-    <section id="testimonials" className="relative py-24 bg-[#05050a] overflow-hidden">
+    <section id="testimonials" className="relative py-24 bg-[#05050a]/40 backdrop-blur-md border-b border-[#00f0ff]/5 overflow-hidden">
       {/* Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] rounded-full bg-[#ff007f]/5 blur-[120px] pointer-events-none" />
 
@@ -30,12 +30,9 @@ export default function Testimonials() {
               Recommendation Letters
             </span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-display font-extrabold tracking-tight text-white">
-            Academic & <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff007f] to-[#00f0ff]">Industry Feedback</span>
+          <h2 className="text-3xl sm:text-4xl font-display font-extrabold tracking-tight text-white max-w-3xl mx-auto leading-tight">
+            Endorsements from my <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff007f] to-[#00f0ff]">academic and industrial partnerships</span>
           </h2>
-          <p className="text-gray-400 text-sm max-w-xl mx-auto">
-            Feedback and endorsements from university mentors, supervisors, and colleagues I have partnered with.
-          </p>
         </div>
 
         {/* Carousel Slider Card */}
@@ -44,7 +41,7 @@ export default function Testimonials() {
           {/* Navigation - Left Arrow */}
           <button
             onClick={handlePrev}
-            className="absolute -left-4 sm:-left-12 p-3 rounded-full bg-[#080916] hover:bg-[#0c0e2a] border border-gray-800 hover:border-[#00f0ff]/50 text-gray-400 hover:text-[#00f0ff] transition-all cursor-pointer z-20 shadow-lg"
+            className="absolute -left-4 sm:-left-12 p-3 rounded-full bg-[#080916]/75 backdrop-blur-md hover:bg-[#0c0e2a] border border-gray-850 hover:border-[#00f0ff]/50 text-gray-400 hover:text-[#00f0ff] transition-all cursor-pointer z-20 shadow-lg"
             aria-label="Previous testimonial"
           >
             <ChevronLeft className="w-5 h-5" />
@@ -59,7 +56,7 @@ export default function Testimonials() {
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95, y: -10 }}
                 transition={{ duration: 0.4 }}
-                className="relative bg-[#080916]/80 border border-gray-800 rounded-3xl p-8 sm:p-12 text-center overflow-hidden shadow-2xl neon-glow-pink"
+                className="relative bg-[#080916]/45 backdrop-blur-md border border-gray-800/80 rounded-3xl p-8 sm:p-12 text-center overflow-hidden shadow-2xl neon-glow-pink"
               >
                 {/* Large Background Quote Symbol */}
                 <Quote className="absolute -top-6 -left-6 w-32 h-32 text-gray-800/10 pointer-events-none transform -rotate-12" />
@@ -100,7 +97,7 @@ export default function Testimonials() {
           {/* Navigation - Right Arrow */}
           <button
             onClick={handleNext}
-            className="absolute -right-4 sm:-right-12 p-3 rounded-full bg-[#080916] hover:bg-[#0c0e2a] border border-gray-800 hover:border-[#00f0ff]/50 text-gray-400 hover:text-[#00f0ff] transition-all cursor-pointer z-20 shadow-lg"
+            className="absolute -right-4 sm:-right-12 p-3 rounded-full bg-[#080916]/75 backdrop-blur-md hover:bg-[#0c0e2a] border border-gray-850 hover:border-[#00f0ff]/50 text-gray-400 hover:text-[#00f0ff] transition-all cursor-pointer z-20 shadow-lg"
             aria-label="Next testimonial"
           >
             <ChevronRight className="w-5 h-5" />

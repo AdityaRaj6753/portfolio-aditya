@@ -18,18 +18,12 @@ export default function Services() {
     switch (id) {
       case 'fullstack':
         return <Globe className="w-8 h-8 text-[#00f0ff]" />;
-      case 'ai3d':
-        return <Cpu className="w-8 h-8 text-[#ff007f]" />;
-      case 'campus':
-        return <BookOpen className="w-8 h-8 text-[#00f0ff]" />;
-      case 'analytics':
-        return <BarChart3 className="w-8 h-8 text-[#ff007f]" />;
-      case 'collab':
-        return <Users className="w-8 h-8 text-[#00f0ff]" />;
       case 'db':
         return <Database className="w-8 h-8 text-[#ff007f]" />;
-      case 'uiux':
-        return <Layers className="w-8 h-8 text-[#00f0ff]" />;
+      case 'analytics':
+        return <BarChart3 className="w-8 h-8 text-[#00f0ff]" />;
+      case 'automation':
+        return <Cpu className="w-8 h-8 text-[#ff007f]" />;
       default:
         return <Globe className="w-8 h-8 text-[#00f0ff]" />;
     }
@@ -50,7 +44,7 @@ export default function Services() {
   };
 
   return (
-    <section id="services" className="relative py-24 bg-[#05050a] overflow-hidden">
+    <section id="services" className="relative py-24 bg-[#05050a]/40 backdrop-blur-md border-b border-[#ff007f]/5 overflow-hidden">
       {/* Background Orbs */}
       <div className="absolute top-1/3 right-1/4 w-[400px] h-[400px] bg-[#ff007f]/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/3 left-1/4 w-[400px] h-[400px] bg-[#00f0ff]/5 rounded-full blur-[120px] pointer-events-none" />
@@ -69,7 +63,7 @@ export default function Services() {
             Services <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#ff007f] to-[#00f0ff]">I Provide</span>
           </h2>
           <p className="text-gray-400 text-sm leading-relaxed">
-            I offer reliable design, data analytics, and full-stack software development services focused on delivering highly practical digital experiences.
+            I offer reliable full-stack software development, structured database management, automated scripting, and custom Power BI business intelligence analytics.
           </p>
         </div>
 
@@ -79,14 +73,14 @@ export default function Services() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: '-100px' }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto"
         >
           {servicesList.map((service) => (
             <motion.div
               key={service.id}
               variants={cardVariants}
               whileHover={{ scale: 1.02 }}
-              className="group relative bg-[#080916]/80 hover:bg-[#0c0e2a]/90 border border-gray-800 hover:border-[#ff007f]/40 rounded-2xl p-8 transition-all duration-300 flex flex-col justify-between overflow-hidden"
+              className="group relative bg-[#080916]/45 backdrop-blur-md hover:bg-[#0c0e2a]/60 border border-gray-800/85 hover:border-[#ff007f]/40 rounded-2xl p-8 transition-all duration-300 flex flex-col justify-between overflow-hidden"
             >
               {/* Radial glow background effect on hover */}
               <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-[#ff007f]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none rounded-tr-2xl" />

@@ -27,11 +27,10 @@ export default function Skills() {
 
   const categories = [
     { id: 'all', label: 'All Tech' },
-    { id: 'frontend', label: 'Frontend' },
-    { id: 'backend', label: 'Backend & DB' },
-    { id: 'ai', label: 'AI & 3D Mesh' },
-    { id: 'tools', label: 'Collaboration' },
-    { id: 'analytics', label: 'Analytics' },
+    { id: 'languages', label: 'Languages' },
+    { id: 'web', label: 'Web Tech' },
+    { id: 'database', label: 'Database' },
+    { id: 'tools', label: 'Tools & Analytics' },
   ];
 
   const getSkillIcon = (name: string) => {
@@ -42,7 +41,7 @@ export default function Skills() {
         return <Globe className="w-6 h-6 text-[#ff007f]" />;
       case 'css3':
         return <Layers className="w-6 h-6 text-[#00f0ff]" />;
-      case 'javascript (es6+)':
+      case 'javascript':
         return <FileCode className="w-6 h-6 text-[#ff007f]" />;
       case 'tailwind css':
         return <Zap className="w-6 h-6 text-[#00f0ff]" />;
@@ -54,24 +53,16 @@ export default function Skills() {
         return <Database className="w-6 h-6 text-[#ff007f]" />;
       case 'python':
         return <Code className="w-6 h-6 text-[#00f0ff]" />;
-      case 'pytorch':
-        return <BrainCircuit className="w-6 h-6 text-[#ff007f]" />;
-      case 'diffusers':
-        return <Compass className="w-6 h-6 text-[#00f0ff]" />;
-      case 'openai api':
-        return <Bot className="w-6 h-6 text-[#ff007f]" />;
-      case '3d generation':
-        return <Box className="w-6 h-6 text-[#00f0ff]" />;
-      case 'git/github':
+      case 'sql':
+        return <Database className="w-6 h-6 text-[#00f0ff]" />;
+      case 'c++':
+        return <Code className="w-6 h-6 text-[#ff007f]" />;
+      case 'git & github':
         return <GitBranch className="w-6 h-6 text-[#ff007f]" />;
-      case 'agile project management':
-        return <Layers className="w-6 h-6 text-[#00f0ff]" />;
-      case 'team coordination':
-        return <Users className="w-6 h-6 text-[#ff007f]" />;
-      case 'microsoft power bi':
+      case 'vs code':
+        return <Box className="w-6 h-6 text-[#00f0ff]" />;
+      case 'power bi':
         return <BarChart3 className="w-6 h-6 text-[#00f0ff]" />;
-      case 'data visualization':
-        return <LineChart className="w-6 h-6 text-[#ff007f]" />;
       default:
         return <Code className="w-6 h-6 text-[#00f0ff]" />;
     }
@@ -82,7 +73,7 @@ export default function Skills() {
     : skillsList.filter((s) => s.category === selectedCategory);
 
   return (
-    <section id="skills" className="relative py-24 bg-[#070814] overflow-hidden">
+    <section id="skills" className="relative py-24 bg-[#05050a]/40 backdrop-blur-md border-b border-[#00f0ff]/5 overflow-hidden">
       {/* Background Ambience */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[300px] rounded-full bg-[#00f0ff]/5 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 left-1/3 w-[300px] h-[300px] rounded-full bg-[#ff007f]/5 blur-[120px] pointer-events-none" />
@@ -101,7 +92,7 @@ export default function Skills() {
             Skills & <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00f0ff] to-[#ff007f]">Technologies</span>
           </h2>
           <p className="text-gray-400 text-sm leading-relaxed">
-            I work with modern tools and research pipelines to build fast, scalable, and highly efficient AI-driven web applications.
+            I work with modern languages, backend frameworks, relational databases, and data analysis pipelines to build robust web systems.
           </p>
         </div>
 
@@ -111,7 +102,7 @@ export default function Skills() {
             <button
               key={cat.id}
               onClick={() => setSelectedCategory(cat.id)}
-              className={`px-4 py-2 rounded-xl text-xs font-mono font-medium border transition-all duration-300 ${
+              className={`px-4 py-2 rounded-xl text-xs font-mono font-medium border transition-all duration-300 cursor-pointer ${
                 selectedCategory === cat.id
                   ? 'bg-gradient-to-r from-[#00f0ff]/20 to-[#ff007f]/20 border-[#00f0ff] text-white shadow-md'
                   : 'bg-[#090a16]/40 border-gray-800 text-gray-400 hover:text-white hover:border-[#00f0ff]/30'
@@ -136,7 +127,7 @@ export default function Skills() {
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.3 }}
                 key={skill.name}
-                className="group relative bg-[#090a18]/60 hover:bg-[#0c0e25]/80 border border-gray-800 hover:border-[#00f0ff]/40 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#00f0ff]/5"
+                className="group relative bg-[#090a18]/45 backdrop-blur-md hover:bg-[#0c0e25]/60 border border-gray-800/80 hover:border-[#00f0ff]/40 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#00f0ff]/5"
               >
                 {/* Accent glow on hover */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-[#00f0ff]/5 to-[#ff007f]/5 opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-300 pointer-events-none" />

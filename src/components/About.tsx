@@ -86,20 +86,16 @@ export default function About() {
                         <span className="col-span-2 text-[#00f0ff]">"Full-Stack & AI Dev"</span>
                       </div>
                       <div className="grid grid-cols-3 gap-1">
-                        <span className="text-[#ff007f]">university:</span>
-                        <span className="col-span-2 text-white">"ARKA JAIN University"</span>
-                      </div>
-                      <div className="grid grid-cols-3 gap-1">
                         <span className="text-[#ff007f]">location:</span>
                         <span className="col-span-2 text-white">"Jamshedpur, India"</span>
                       </div>
                       <div className="grid grid-cols-3 gap-1">
                         <span className="text-[#ff007f]">status:</span>
-                        <span className="col-span-2 text-green-400">"4th-Year CSE Student"</span>
+                        <span className="col-span-2 text-green-400">"Available for Work"</span>
                       </div>
                       <div className="grid grid-cols-3 gap-1">
                         <span className="text-[#ff007f]">interests:</span>
-                        <span className="col-span-2 text-[#00f0ff]">["Web_Dev", "GenAI", "3D_Mesh"]</span>
+                        <span className="col-span-2 text-[#00f0ff]">["Full_Stack", "SQL_Databases", "Data_Analytics", "API_Design"]</span>
                       </div>
                     </div>
                   </div>
@@ -110,29 +106,20 @@ export default function About() {
                     <p className="text-gray-500"># Academic Credentials</p>
                     <div className="border-l-2 border-[#00f0ff] pl-3 py-1 space-y-1">
                       <p className="font-semibold text-white">B.Tech in Computer Science & Eng.</p>
-                      <p className="text-gray-400 text-[11px]">ARKA JAIN University, Jamshedpur</p>
-                      <p className="text-[#00f0ff] text-[10px]">Expected Graduation: June 2027</p>
-                    </div>
-                    <div className="border-l-2 border-gray-800 pl-3 py-1 space-y-1">
-                      <p className="font-semibold text-gray-400">Senior Secondary Education</p>
-                      <p className="text-gray-500 text-[11px]">Jamshedpur, Jharkhand</p>
-                      <p className="text-gray-500 text-[10px]">Focus: Physics, Chemistry & Mathematics</p>
+                      <p className="text-gray-400 text-[11px]">Specialization in Software Development</p>
+                      <p className="text-[#00f0ff] text-[10.5px]">CGPA: 6.50 / 10.00</p>
                     </div>
                   </div>
                 )}
 
                 {activeTab === 'exp' && (
                   <div className="space-y-4">
-                    <p className="text-gray-500"># Engineering Background</p>
+                    <p className="text-gray-500"># Industrial Experience</p>
                     <div className="border-l-2 border-[#ff007f] pl-3 py-1 space-y-1">
-                      <p className="font-semibold text-white">AI Research Internship</p>
-                      <p className="text-gray-400 text-[11px]">NIT Jamshedpur</p>
-                      <p className="text-gray-500 text-[10px]">Text-to-3D Model (Python, PyTorch, Diffusers)</p>
-                    </div>
-                    <div className="border-l-2 border-gray-800 pl-3 py-1 space-y-1">
-                      <p className="font-semibold text-gray-400">Data Analytics Intern</p>
-                      <p className="text-gray-500 text-[11px]">Flandez Software Solutions</p>
-                      <p className="text-gray-500 text-[10px]">Data Processing & Interactive Power BI</p>
+                      <p className="font-semibold text-white">Data Analytics Intern</p>
+                      <p className="text-gray-400 text-[11px]">Flandez Software Solution</p>
+                      <p className="text-gray-500 text-[10px]">May 2025 – June 2025</p>
+                      <p className="text-gray-400 text-[10.5px] leading-relaxed">Completed 30-day industrial training program. Focused on streamlining ETL pipelines and using DAX functions for Power BI visualizations.</p>
                     </div>
                   </div>
                 )}
@@ -177,9 +164,9 @@ export default function About() {
               <div className="grid grid-cols-3 gap-4 pt-4 border-t border-gray-800">
                 <div className="space-y-1">
                   <div className="text-2xl font-display font-bold text-white flex items-center">
-                    4<span className="text-[#00f0ff] text-base font-normal ml-0.5">th</span>
+                    AI<span className="text-[#00f0ff] text-sm font-normal ml-0.5">/ML</span>
                   </div>
-                  <div className="text-[10px] font-mono text-gray-500 uppercase tracking-wider">Year CSE Student</div>
+                  <div className="text-[10px] font-mono text-gray-500 uppercase tracking-wider">Driven Solutions</div>
                 </div>
                 <div className="space-y-1">
                   <div className="text-2xl font-display font-bold text-white flex items-center">
@@ -198,11 +185,13 @@ export default function About() {
               {/* Resume Download CTA */}
               <div className="pt-4 flex flex-col sm:flex-row gap-4">
                 <a
-                  href="#contact"
+                  href="/resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="px-6 py-3 rounded-xl bg-gradient-to-r from-[#00f0ff]/10 to-transparent border border-[#00f0ff]/30 hover:border-[#ff007f] hover:from-[#ff007f]/5 hover:to-transparent text-gray-300 hover:text-white font-semibold text-xs uppercase tracking-wider transition-all duration-300 flex items-center justify-center gap-2 group"
                 >
                   <FileText className="w-4 h-4 text-[#00f0ff] group-hover:text-[#ff007f] transition-all" />
-                  View Portfolio Resume
+                  VIEW PORTFOLIO RESUME
                 </a>
               </div>
 

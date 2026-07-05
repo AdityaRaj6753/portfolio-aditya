@@ -1,17 +1,20 @@
-# Aditya Raj - Portfolio
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-Welcome to my personal portfolio! This project showcases my journey as a 4th-year Computer Science Engineering student, my work in MERN stack development, and my current research in AI-driven 3D modeling at NIT Jamshedpur.
+# Run and deploy your AI Studio app
 
-## Tech Stack
-- Frontend: React, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3
-- Backend: Node.js, Express.js, MySQL
-- AI/ML & 3D: Python, PyTorch, Diffusers, OpenAI API
-- Tools: Git/GitHub, Microsoft Power BI, Agile Project Management
+This contains everything you need to run your app locally.
 
-## Projects
-- **Text-to-3D Model Generator:** AI-powered system for 3D generation.
-- **Smart Canteen & College Book Store:** Campus-centric MERN stack solutions.
-- **Campus to Career & Event Management:** Collaborative platforms for student growth.
+View your app in AI Studio: https://ai.studio/apps/6dfce9cf-6bf7-404b-bfb8-cfc0d392320e
 
-## Connect with me
-Feel free to check out my live project or connect via email!
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
